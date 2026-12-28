@@ -401,6 +401,7 @@ async def robot_loop():
             robot.loop()
         else:
             tonkalib.led.off()
+            tonkalib.robot.stop()
 
         await asyncio.sleep_ms(20)  # ~50 Hz
 
